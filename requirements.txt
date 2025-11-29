@@ -1,0 +1,10 @@
+# Algebra-GAN: Learnable Algebraic Structure Discovery
+# Richard's phone-induced fever dream made real
+# "I just said things, honest" - Richard, 2025
+
+torch>=2.0.0
+torchvision>=0.15.0
+numpy>=1.24.0
+matplotlib>=3.7.0
+tqdm>=4.65.0
+pillow>=9.5.0
